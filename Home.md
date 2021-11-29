@@ -6,4 +6,4 @@ To learn how to use the app, please follow the instruction in the link
 
 [HybridMuse Manual](https://abrasive-lightyear-f6a.notion.site/HybridMuse-18a2b4e869ea492f843a03e9046842b2)
 
-Or download the Manual as pdf or html
+Or download the Manual as [pdf](https://github.com/gutzcha/HybridMuse/raw/master/HybridMuseManualPDF.pdf)or [html](https://github.com/gutzcha/HybridMuse/raw/master/HybridMuseManualHTML.zip)
